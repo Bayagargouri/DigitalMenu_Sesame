@@ -1,0 +1,292 @@
+{
+  "categories": [
+    {
+      "key": "cafes",
+      "name": "Cafés"
+    },
+    {
+      "key": "boissons",
+      "name": "Boissons"
+    },
+    {
+      "key": "viennoiseries",
+      "name": "Viennoiseries"
+    },
+    {
+      "key": "sandwichs",
+      "name": "Sandwichs"
+    },
+    {
+      "key": "desserts",
+      "name": "Desserts"
+    }
+  ],
+  "products": [
+    {
+      "name": "Cappuccino",
+      "description": "Espresso, lait chaud et mousse de lait",
+      "price": 8.5,
+      "image": "https://images.unsplash.com/photo-1572449043416-55f4685c9bb7?w=800&q=80",
+      "categoryKey": "cafes",
+      "available": true
+    },
+    {
+      "name": "Latte Macchiato",
+      "description": "Espresso, lait chaud et mousse légère",
+      "price": 9.0,
+      "image": "https://images.unsplash.com/photo-1561882468-9110e03e0f78?w=800&q=80",
+      "categoryKey": "cafes",
+      "available": true
+    },
+    {
+      "name": "Espresso",
+      "description": "Café intense et aromatique",
+      "price": 5.0,
+      "image": "https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=800&q=80",
+      "categoryKey": "cafes",
+      "available": true
+    },
+    {
+      "name": "Americano",
+      "description": "Espresso allongé à l'eau chaude",
+      "price": 6.0,
+      "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80",
+      "categoryKey": "cafes",
+      "available": true
+    },
+    {
+      "name": "Café Latte",
+      "description": "Espresso et lait chaud",
+      "price": 9.5,
+      "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800&q=80",
+      "categoryKey": "cafes",
+      "available": true
+    },
+    {
+      "name": "Mocha",
+      "description": "Espresso, chocolat et lait",
+      "price": 10.0,
+      "image": "https://images.unsplash.com/photo-1578374173713-2f6e5c0d3e9c?w=800&q=80",
+      "categoryKey": "cafes",
+      "available": true
+    },
+    {
+      "name": "Flat White",
+      "description": "Espresso et lait micro-moussé",
+      "price": 9.0,
+      "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&q=80",
+      "categoryKey": "cafes",
+      "available": true
+    },
+    {
+      "name": "Café Glacé",
+      "description": "Espresso servi avec des glaçons",
+      "price": 8.5,
+      "image": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=800&q=80",
+      "categoryKey": "cafes",
+      "available": true
+    },
+    {
+      "name": "Jus d'Orange Frais",
+      "description": "Jus d'orange pressé",
+      "price": 7.5,
+      "image": "https://images.unsplash.com/photo-1613478223719-2ab802602423?w=800&q=80",
+      "categoryKey": "boissons",
+      "available": true
+    },
+    {
+      "name": "Thé Vert",
+      "description": "Thé vert biologique",
+      "price": 5.5,
+      "image": "https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9?w=800&q=80",
+      "categoryKey": "boissons",
+      "available": true
+    },
+    {
+      "name": "Thé à la Menthe",
+      "description": "Thé traditionnel à la menthe",
+      "price": 6.0,
+      "image": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=800&q=80",
+      "categoryKey": "boissons",
+      "available": true
+    },
+    {
+      "name": "Chocolat Chaud",
+      "description": "Boisson chaude au chocolat",
+      "price": 8.0,
+      "image": "https://images.unsplash.com/photo-1542990253-0b8f5ac7a0d3?w=800&q=80",
+      "categoryKey": "boissons",
+      "available": true
+    },
+    {
+      "name": "Smoothie Fraise",
+      "description": "Smoothie aux fraises fraîches",
+      "price": 10.0,
+      "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=800&q=80",
+      "categoryKey": "boissons",
+      "available": true
+    },
+    {
+      "name": "Milkshake Vanille",
+      "description": "Milkshake crémeux à la vanille",
+      "price": 11.0,
+      "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=800&q=80",
+      "categoryKey": "boissons",
+      "available": true
+    },
+    {
+      "name": "Limonade Maison",
+      "description": "Citron frais et eau pétillante",
+      "price": 7.0,
+      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=800&q=80",
+      "categoryKey": "boissons",
+      "available": true
+    },
+    {
+      "name": "Eau Minérale",
+      "description": "Bouteille d'eau de 50 cl",
+      "price": 3.0,
+      "image": "https://images.unsplash.com/photo-1564419320461-6870880221ad?w=800&q=80",
+      "categoryKey": "boissons",
+      "available": true
+    },
+    {
+      "name": "Croissant Beurre",
+      "description": "Croissant pur beurre croustillant",
+      "price": 3.5,
+      "image": "https://images.unsplash.com/photo-1555507036-ab794f4ade6a?w=800&q=80",
+      "categoryKey": "viennoiseries",
+      "available": true
+    },
+    {
+      "name": "Pain au Chocolat",
+      "description": "Viennoiserie au chocolat fondant",
+      "price": 4.0,
+      "image": "https://images.unsplash.com/photo-1608198093002-ad4e005484ec?w=800&q=80",
+      "categoryKey": "viennoiseries",
+      "available": true
+    },
+    {
+      "name": "Pain aux Raisins",
+      "description": "Pâte feuilletée garnie de crème et raisins",
+      "price": 4.5,
+      "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800&q=80",
+      "categoryKey": "viennoiseries",
+      "available": true
+    },
+    {
+      "name": "Brioche",
+      "description": "Brioche moelleuse artisanale",
+      "price": 4.0,
+      "image": "https://images.unsplash.com/photo-1483695028939-5bb13f8648b0?w=800&q=80",
+      "categoryKey": "viennoiseries",
+      "available": true
+    },
+    {
+      "name": "Chausson aux Pommes",
+      "description": "Feuilleté garni de compote de pommes",
+      "price": 4.5,
+      "image": "https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=800&q=80",
+      "categoryKey": "viennoiseries",
+      "available": true
+    },
+    {
+      "name": "Sandwich Poulet",
+      "description": "Poulet grillé, salade et tomate",
+      "price": 14.5,
+      "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=800&q=80",
+      "categoryKey": "sandwichs",
+      "available": true
+    },
+    {
+      "name": "Sandwich Thon",
+      "description": "Thon, œufs, laitue et mayonnaise",
+      "price": 13.5,
+      "image": "https://images.unsplash.com/photo-1553909489-cd47e0907980?w=800&q=80",
+      "categoryKey": "sandwichs",
+      "available": true
+    },
+    {
+      "name": "Club Sandwich",
+      "description": "Poulet, bacon, fromage et tomate",
+      "price": 16.0,
+      "image": "https://images.unsplash.com/photo-1539252554453-80ab65ce3586?w=800&q=80",
+      "categoryKey": "sandwichs",
+      "available": true
+    },
+    {
+      "name": "Panini Fromage",
+      "description": "Panini chaud au fromage fondant",
+      "price": 12.0,
+      "image": "https://images.unsplash.com/photo-1528736235302-52922df5c122?w=800&q=80",
+      "categoryKey": "sandwichs",
+      "available": true
+    },
+    {
+      "name": "Wrap César",
+      "description": "Poulet, parmesan, salade et sauce César",
+      "price": 15.0,
+      "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=800&q=80",
+      "categoryKey": "sandwichs",
+      "available": true
+    },
+    {
+      "name": "Cheesecake",
+      "description": "Cheesecake crémeux au coulis de fruits rouges",
+      "price": 12.0,
+      "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=800&q=80",
+      "categoryKey": "desserts",
+      "available": true
+    },
+    {
+      "name": "Fondant au Chocolat",
+      "description": "Gâteau au chocolat avec cœur fondant",
+      "price": 11.5,
+      "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=800&q=80",
+      "categoryKey": "desserts",
+      "available": true
+    },
+    {
+      "name": "Tiramisu",
+      "description": "Dessert italien au café et mascarpone",
+      "price": 10.5,
+      "image": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=800&q=80",
+      "categoryKey": "desserts",
+      "available": true
+    },
+    {
+      "name": "Brownie",
+      "description": "Brownie au chocolat et noix",
+      "price": 8.5,
+      "image": "https://images.unsplash.com/photo-1606312619070-d48b4c652a52?w=800&q=80",
+      "categoryKey": "desserts",
+      "available": true
+    },
+    {
+      "name": "Salade de Fruits",
+      "description": "Assortiment de fruits frais de saison",
+      "price": 9.0,
+      "image": "https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?w=800&q=80",
+      "categoryKey": "desserts",
+      "available": true
+    },
+    {
+      "name": "Crème Brûlée",
+      "description": "Crème vanillée caramélisée",
+      "price": 10.0,
+      "image": "https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?w=800&q=80",
+      "categoryKey": "desserts",
+      "available": true
+    }
+  ],
+  "offers": [
+    {
+      "title": "Pause Café",
+      "description": "-20% sur tous les cafés de 8h à 10h",
+      "discount": 20,
+      "startDate": "2026-07-01T00:00:00.000Z",
+      "endDate": "2026-12-31T23:59:59.000Z",
+      "active": true
+    }
+  ]
+}

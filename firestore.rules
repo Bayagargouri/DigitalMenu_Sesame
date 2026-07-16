@@ -1,0 +1,30 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Lecture publique du menu (le client scanne juste un QR code, pas d'authentification)
+    // Ecriture réservée à l'administration (via console Firebase ou back-office séparé)
+    match /categories/{categoryId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    match /products/{productId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    match /offers/{offerId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // Les clients créent une commande depuis l'app (pas d'authentification),
+    // mais ne peuvent ni la lire, ni la modifier, ni la supprimer ensuite.
+    // La lecture/gestion se fait côté back-office (console Firebase ou admin SDK).
+    match /Commande/{commandeId} {
+      allow create: if true;
+      allow read, update, delete: if false;
+    }
+  }
+}

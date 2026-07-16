@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Digital Menu App",
+    "slug": "digital-menu-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "L'application a besoin de la caméra pour scanner le QR Code du restaurant."
+      }
+    },
+    "android": {
+      "permissions": [
+        "CAMERA"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#FAF7F2"
+      }
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "L'application a besoin de la caméra pour scanner le QR Code du restaurant."
+        }
+      ],
+      "expo-font"
+    ]
+  }
+}
